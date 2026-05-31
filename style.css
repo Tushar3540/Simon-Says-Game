@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.box-container{
+    justify-self: center;
+    height: 500px;
+    width: 500px;
+    border: 2px solid black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.box{
+    border-radius: 50px;
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+}
+
+.red{
+    background-color: rgb(227, 104, 104);
+}
+.green{
+    background-color: rgb(162, 240, 162);
+}
+.yellow{
+    background-color: rgb(255, 255, 171);
+}
+.blue{
+    background-color: rgb(132, 132, 252);
+}
+
+.gameFlash{
+    background-color: white;
+}
+
+.userFlash{
+    background-color: greenyellow;
+}

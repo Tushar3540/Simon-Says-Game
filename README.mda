@@ -1,0 +1,21 @@
+# Simon Says Game
+
+An interactive memory game built using HTML, CSS, and JavaScript.
+
+## Screenshot
+![Simon Says Game Screenshot](screenshot.png)
+
+## Features
+- Dynamic color sequence generation
+- User input validation
+- Increasing difficulty levels
+- Interactive animations
+- Responsive UI
+
+## Tech Stack
+- HTML
+- CSS
+- JavaScript
+
+## Author
+Tushar Rawat
